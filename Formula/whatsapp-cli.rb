@@ -1,9 +1,9 @@
 class WhatsappCli < Formula
   desc "WhatsApp from your terminal"
   homepage "https://github.com/Wysie/whatsapp-cli"
-  url "https://github.com/wysie/whatsapp-cli/archive/refs/tags/v1.0.0-wysie.1.tar.gz"
-  version "1.0.0-wysie.1"
-  sha256 "27206faf3fe72bc400589dd0f80054a080b29c2c5753dc26eece6cde8f36cb0e"
+  url "https://github.com/wysie/whatsapp-cli/archive/refs/tags/v1.0.0-wysie.2.tar.gz"
+  version "1.0.0-wysie.2"
+  sha256 "1b5f85e0acd402f78e4366b5072128208132d736804d11580732db1170568759"
   license "MIT"
 
   depends_on "go" => :build
